@@ -21,7 +21,6 @@
 <body>
   <div class="wrap">
     <div class="slot" id="banner"></div>
-    <div class="slot" id="terminal"></div>
     <div class="slot" id="skills"></div>
     <div class="hint">Append <code>?t=4</code> to freeze the animation at 4 seconds.</div>
   </div>
@@ -37,7 +36,6 @@
     (async () => {
       await Promise.all([
         inlineSvg('banner', 'assets/banner.svg'),
-        inlineSvg('terminal', 'assets/terminal.svg'),
         inlineSvg('skills', 'assets/skills.svg'),
       ]);
       if (t !== null) {

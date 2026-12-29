@@ -1,309 +1,170 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-label="Manurupan M — B.Tech ECE. VLSI and RTL design, AI and machine learning, quantum computing, edge AI.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380" role="img" aria-label="Manurupan M — C, C++, Python, KiCad, ngspice and OpenCode.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#070c17"/>
       <stop offset="0.55" stop-color="#0a1120"/>
       <stop offset="1" stop-color="#0b0f1f"/>
     </linearGradient>
-
     <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#f8fafc"/>
-      <stop offset="0.6" stop-color="#dbeafe"/>
+      <stop offset="0.65" stop-color="#dbeafe"/>
       <stop offset="1" stop-color="#5eead4"/>
     </linearGradient>
-
     <linearGradient id="chipStroke" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#5eead4"/>
       <stop offset="0.55" stop-color="#22d3ee"/>
       <stop offset="1" stop-color="#818cf8"/>
     </linearGradient>
-
     <linearGradient id="die" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#12203a"/>
       <stop offset="1" stop-color="#070e19"/>
     </linearGradient>
-
     <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.5"/>
       <stop offset="0.5" stop-color="#334155" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#818cf8" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0.45"/>
     </linearGradient>
-
     <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#5eead4"/>
       <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
     </linearGradient>
-
     <radialGradient id="glowCyan">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.26"/>
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.24"/>
       <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
-
     <radialGradient id="glowViolet">
-      <stop offset="0" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="0" stop-color="#818cf8" stop-opacity="0.2"/>
       <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
     </radialGradient>
-
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#1e293b" stroke-width="1"/>
     </pattern>
-
     <pattern id="dieGrid" width="14" height="14" patternUnits="userSpaceOnUse">
       <path d="M14 0H0V14" fill="none" stroke="#22d3ee" stroke-opacity="0.10" stroke-width="1"/>
     </pattern>
-
     <linearGradient id="fadeGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/>
-      <stop offset="0.85" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="0.85" stop-color="#ffffff" stop-opacity="0.08"/>
     </linearGradient>
-
     <mask id="gridFade">
-      <rect width="1280" height="440" fill="url(#fadeGrad)"/>
+      <rect width="1280" height="380" fill="url(#fadeGrad)"/>
     </mask>
   </defs>
 
   <style>
     text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
     .mono { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", Consolas, "Courier New", monospace; }
-
-    .grid-drift { animation: drift 20s linear infinite; }
+    .grid-drift { animation: drift 22s linear infinite; }
     @keyframes drift { to { transform: translate(40px, 40px); } }
-
-    .blob1 { animation: blob 14s ease-in-out infinite alternate; transform-origin: 1035px 190px; transform-box: view-box; }
-    .blob2 { animation: blob 18s ease-in-out infinite alternate-reverse; transform-origin: 780px 400px; transform-box: view-box; }
-    @keyframes blob {
-      0% { opacity: 0.55; transform: scale(0.92); }
-      100% { opacity: 0.95; transform: scale(1.08); }
-    }
-
+    .blob { animation: blob 14s ease-in-out infinite alternate; transform-origin: 1035px 175px; transform-box: view-box; }
+    @keyframes blob { 0% { opacity: 0.55; transform: scale(0.94); } 100% { opacity: 0.95; transform: scale(1.06); } }
     .name { animation: rise 0.85s cubic-bezier(0.22, 0.61, 0.36, 1) both; }
-    .subline { animation: rise 0.85s 0.2s cubic-bezier(0.22, 0.61, 0.36, 1) both; }
+    .sub { animation: rise 0.85s 0.2s cubic-bezier(0.22, 0.61, 0.36, 1) both; }
     .tag { animation: rise 0.7s 0.1s cubic-bezier(0.22, 0.61, 0.36, 1) both; }
-    .footer { animation: rise 0.7s 0.6s cubic-bezier(0.22, 0.61, 0.36, 1) both; }
-    .pill { animation: rise 0.65s cubic-bezier(0.22, 0.61, 0.36, 1) both; }
-    .p1 { animation-delay: 0.35s; }
-    .p2 { animation-delay: 0.43s; }
-    .p3 { animation-delay: 0.51s; }
-    .p4 { animation-delay: 0.59s; }
-    @keyframes rise {
-      from { opacity: 0; transform: translateY(14px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
     .dot-pulse { animation: dotPulse 2s ease-in-out infinite; }
-    @keyframes dotPulse {
-      0%, 100% { opacity: 0.35; }
-      50% { opacity: 1; }
-    }
-
+    @keyframes dotPulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
     .accent { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.1s 0.35s ease forwards; }
     @keyframes draw { to { stroke-dashoffset: 0; } }
-
-    .role { opacity: 0; }
-    .r1 { animation: role 12s 0s infinite; }
-    .r2 { animation: role 12s 3s infinite; }
-    .r3 { animation: role 12s 6s infinite; }
-    .r4 { animation: role 12s 9s infinite; }
-    @keyframes role {
-      0% { opacity: 0; transform: translateY(10px); }
-      4% { opacity: 1; transform: translateY(0); }
-      21% { opacity: 1; transform: translateY(0); }
-      25% { opacity: 0; transform: translateY(-8px); }
-      100% { opacity: 0; transform: translateY(-8px); }
-    }
-
-    .trace {
-      fill: none;
-      stroke: #22d3ee;
-      stroke-width: 1.6;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-      opacity: 0.32;
-      stroke-dasharray: 1;
-      stroke-dashoffset: 1;
-      animation: draw 1.5s ease forwards;
-    }
-    .t1 { animation-delay: 0.15s; }
-    .t2 { animation-delay: 0.25s; }
-    .t3 { animation-delay: 0.35s; }
-    .t4 { animation-delay: 0.45s; }
-    .t5 { animation-delay: 0.55s; }
-    .t6 { animation-delay: 0.65s; }
-    .t7 { animation-delay: 0.75s; }
-    .t8 { animation-delay: 0.85s; }
-
-    .flow {
-      fill: none;
-      stroke: #5eead4;
-      stroke-width: 2;
-      stroke-linecap: round;
-      opacity: 0.9;
-      stroke-dasharray: 14 230;
-      animation: flow 3.4s linear infinite;
-    }
+    .trace { fill: none; stroke: #22d3ee; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: 0.3; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.5s ease forwards; }
+    .t1 { animation-delay: 0.15s; } .t2 { animation-delay: 0.25s; } .t3 { animation-delay: 0.35s; } .t4 { animation-delay: 0.45s; }
+    .t5 { animation-delay: 0.55s; } .t6 { animation-delay: 0.65s; } .t7 { animation-delay: 0.75s; } .t8 { animation-delay: 0.85s; }
+    .flow { fill: none; stroke: #5eead4; stroke-width: 2; stroke-linecap: round; opacity: 0.85; stroke-dasharray: 14 230; animation: flow 3.4s linear infinite; }
     @keyframes flow { to { stroke-dashoffset: -244; } }
-
     .pin { stroke: #22d3ee; stroke-width: 1.6; opacity: 0.25; animation: pin 2.8s ease-in-out infinite; }
-    @keyframes pin {
-      0%, 100% { opacity: 0.25; }
-      50% { opacity: 0.85; }
-    }
-
-    .orbit-group { transform-origin: 1035px 220px; transform-box: view-box; animation: spin 26s linear infinite; }
-    .ring-inner { transform-origin: 1035px 220px; transform-box: view-box; animation: spin 40s linear infinite reverse; }
+    @keyframes pin { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.85; } }
+    .orbit-group { transform-origin: 1035px 190px; transform-box: view-box; animation: spin 26s linear infinite; }
+    .ring-inner { transform-origin: 1035px 190px; transform-box: view-box; animation: spin 42s linear infinite reverse; }
     @keyframes spin { to { transform: rotate(360deg); } }
-
     .die-glow { animation: dieGlow 4.5s ease-in-out infinite; }
-    @keyframes dieGlow {
-      0%, 100% { opacity: 0.45; }
-      50% { opacity: 0.9; }
-    }
-
-    .wave { fill: none; stroke: #22d3ee; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; opacity: 0.4; stroke-dasharray: 18 200; animation: flow 3s linear infinite; }
-
+    @keyframes dieGlow { 0%, 100% { opacity: 0.4; } 50% { opacity: 0.85; } }
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; }
       .trace { stroke-dashoffset: 0; }
-      .flow, .wave { opacity: 0; }
-      .role { opacity: 0; }
-      .r1 { opacity: 1; }
+      .flow { opacity: 0; }
     }
   </style>
 
-  <!-- background -->
-  <rect x="2" y="2" width="1276" height="436" rx="26" fill="url(#bg)"/>
-  <g mask="url(#gridFade)" opacity="0.55">
-    <g class="grid-drift">
-      <rect x="-40" y="-40" width="1400" height="520" fill="url(#grid)"/>
-    </g>
+  <rect x="2" y="2" width="1276" height="376" rx="26" fill="url(#bg)"/>
+  <g mask="url(#gridFade)" opacity="0.5">
+    <g class="grid-drift"><rect x="-40" y="-40" width="1400" height="460" fill="url(#grid)"/></g>
   </g>
-  <circle class="blob1" cx="1035" cy="190" r="280" fill="url(#glowCyan)"/>
-  <circle class="blob2" cx="780" cy="400" r="300" fill="url(#glowViolet)"/>
-  <rect x="2.5" y="2.5" width="1275" height="435" rx="25.5" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+  <circle class="blob" cx="1055" cy="160" r="270" fill="url(#glowCyan)"/>
+  <circle class="blob" cx="760" cy="350" r="300" fill="url(#glowViolet)" style="animation-delay:-6s"/>
+  <rect x="2.5" y="2.5" width="1275" height="375" rx="25.5" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+
+  <!-- left: minimal intro -->
+  <g>
+    <g class="tag">
+      <circle class="dot-pulse" cx="74" cy="104" r="3.5" fill="#5eead4"/>
+      <text class="mono" x="88" y="109" font-size="13" letter-spacing="2.5" fill="#5eead4">PROFILE</text>
+    </g>
+    <text class="name" x="64" y="200" font-size="76" font-weight="800" letter-spacing="1.5" fill="url(#nameGrad)">MANURUPAN M</text>
+    <line class="accent" pathLength="1" x1="68" y1="226" x2="300" y2="226" stroke="url(#accentLine)" stroke-width="2.5" stroke-linecap="round"/>
+    <text class="sub mono" x="68" y="278" font-size="21" fill="#94a3b8">C · C++ · Python · KiCad · ngspice · OpenCode</text>
+  </g>
 
   <!-- circuit traces around the die -->
   <g>
-    <path class="trace t1" pathLength="1" d="M893 150 H866 L846 130 H808"/>
-    <path class="flow" d="M893 150 H866 L846 130 H808"/>
-    <path class="trace t2" pathLength="1" d="M893 220 H860 L840 200 H790"/>
-    <path class="flow" style="animation-delay:-1.1s" d="M893 220 H860 L840 200 H790"/>
-    <path class="trace t3" pathLength="1" d="M893 290 H866 L846 310 H808"/>
-    <path class="flow" style="animation-delay:-2.2s" d="M893 290 H866 L846 310 H808"/>
-    <path class="trace t4" pathLength="1" d="M955 82 V56 L935 36 H900"/>
-    <path class="flow" style="animation-delay:-0.5s" d="M955 82 V56 L935 36 H900"/>
-    <path class="trace t5" pathLength="1" d="M1115 82 V56 L1135 36 H1170"/>
-    <path class="flow" style="animation-delay:-1.7s" d="M1115 82 V56 L1135 36 H1170"/>
-    <path class="trace t6" pathLength="1" d="M1177 220 H1204 L1224 240 H1260"/>
-    <path class="flow" style="animation-delay:-2.7s" d="M1177 220 H1204 L1224 240 H1260"/>
-    <path class="trace t7" pathLength="1" d="M955 358 V386 L935 406 H900"/>
-    <path class="flow" style="animation-delay:-0.8s" d="M955 358 V386 L935 406 H900"/>
-    <path class="trace t8" pathLength="1" d="M1115 358 V386 L1135 406 H1170"/>
-    <path class="flow" style="animation-delay:-2s" d="M1115 358 V386 L1135 406 H1170"/>
+    <path class="trace t1" pathLength="1" d="M893 120 H866 L846 100 H808"/>
+    <path class="flow" d="M893 120 H866 L846 100 H808"/>
+    <path class="trace t2" pathLength="1" d="M893 190 H860 L840 170 H790"/>
+    <path class="flow" style="animation-delay:-1.1s" d="M893 190 H860 L840 170 H790"/>
+    <path class="trace t3" pathLength="1" d="M893 260 H866 L846 280 H808"/>
+    <path class="flow" style="animation-delay:-2.2s" d="M893 260 H866 L846 280 H808"/>
+    <path class="trace t4" pathLength="1" d="M955 52 V26 L935 6 H900"/>
+    <path class="flow" style="animation-delay:-0.5s" d="M955 52 V26 L935 6 H900"/>
+    <path class="trace t5" pathLength="1" d="M1115 52 V26 L1135 6 H1170"/>
+    <path class="flow" style="animation-delay:-1.7s" d="M1115 52 V26 L1135 6 H1170"/>
+    <path class="trace t6" pathLength="1" d="M1177 190 H1204 L1224 210 H1260"/>
+    <path class="flow" style="animation-delay:-2.7s" d="M1177 190 H1204 L1224 210 H1260"/>
+    <path class="trace t7" pathLength="1" d="M955 328 V356 L935 376 H900"/>
+    <path class="flow" style="animation-delay:-0.8s" d="M955 328 V356 L935 376 H900"/>
+    <path class="trace t8" pathLength="1" d="M1115 328 V356 L1135 376 H1170"/>
+    <path class="flow" style="animation-delay:-2s" d="M1115 328 V356 L1135 376 H1170"/>
   </g>
 
-  <!-- left: bio text -->
+  <!-- right: chip -->
   <g>
-    <g class="tag">
-      <circle class="dot-pulse" cx="74" cy="69" r="3.5" fill="#5eead4"/>
-      <text x="88" y="74" class="mono" font-size="13" letter-spacing="2.5" fill="#5eead4">SILICON LAB · PROFILE 001</text>
-    </g>
-
-    <text class="name" x="64" y="160" font-size="72" font-weight="800" letter-spacing="1.5" fill="url(#nameGrad)">MANURUPAN M</text>
-    <line class="accent" pathLength="1" x1="68" y1="184" x2="300" y2="184" stroke="url(#accentLine)" stroke-width="2.5" stroke-linecap="round"/>
-
-    <text x="68" y="236" class="mono" font-size="25" font-weight="700" fill="#5eead4">&gt;</text>
-    <text class="role r1 mono" x="102" y="236" font-size="23" font-weight="600" fill="#f1f5f9">VLSI &amp; RTL DESIGN</text>
-    <text class="role r2 mono" x="102" y="236" font-size="23" font-weight="600" fill="#f1f5f9">AI / MACHINE LEARNING</text>
-    <text class="role r3 mono" x="102" y="236" font-size="23" font-weight="600" fill="#f1f5f9">QUANTUM COMPUTING</text>
-    <text class="role r4 mono" x="102" y="236" font-size="23" font-weight="600" fill="#f1f5f9">EDGE AI SYSTEMS</text>
-
-    <text class="subline" x="68" y="278" font-size="17" fill="#94a3b8">B.Tech ECE @ SRM IST Tiruchirappalli · 2025 — 2029</text>
-
-    <g transform="translate(68 306)">
-      <g transform="translate(0 0)">
-        <g class="pill p1">
-          <rect width="116" height="34" rx="17" fill="#0b1424" stroke="#22d3ee" stroke-opacity="0.35"/>
-          <circle cx="18" cy="17" r="3" fill="#5eead4"/>
-          <text x="30" y="22" class="mono" font-size="12" letter-spacing="0.8" fill="#cbd5e1">VLSI / RTL</text>
-        </g>
-      </g>
-      <g transform="translate(128 0)">
-        <g class="pill p2">
-          <rect width="94" height="34" rx="17" fill="#0b1424" stroke="#818cf8" stroke-opacity="0.4"/>
-          <circle cx="18" cy="17" r="3" fill="#818cf8"/>
-          <text x="30" y="22" class="mono" font-size="12" letter-spacing="0.8" fill="#cbd5e1">AI / ML</text>
-        </g>
-      </g>
-      <g transform="translate(234 0)">
-        <g class="pill p3">
-          <rect width="184" height="34" rx="17" fill="#0b1424" stroke="#fbbf24" stroke-opacity="0.35"/>
-          <circle cx="18" cy="17" r="3" fill="#fbbf24"/>
-          <text x="30" y="22" class="mono" font-size="12" letter-spacing="0.8" fill="#cbd5e1">QUANTUM COMPUTING</text>
-        </g>
-      </g>
-      <g transform="translate(430 0)">
-        <g class="pill p4">
-          <rect width="118" height="34" rx="17" fill="#0b1424" stroke="#34d399" stroke-opacity="0.35"/>
-          <circle cx="18" cy="17" r="3" fill="#34d399"/>
-          <text x="30" y="22" class="mono" font-size="12" letter-spacing="0.8" fill="#cbd5e1">EDGE AI</text>
-        </g>
-      </g>
-    </g>
-
-    <text class="footer mono" x="68" y="382" font-size="13" letter-spacing="0.6" fill="#64748b">// building at the intersection of silicon &amp; intelligence</text>
-  </g>
-
-  <!-- bottom signal wave -->
-  <path class="wave" d="M68 424 H170 L180 418 L190 430 L200 424 H300 L310 421 L320 427 L330 424 H430 M900 424 H1000 L1010 418 L1020 430 L1030 424 H1130"/>
-
-  <!-- right: chip / die -->
-  <g>
-    <circle cx="1035" cy="220" r="190" fill="url(#glowCyan)" opacity="0.55"/>
+    <circle cx="1035" cy="190" r="190" fill="url(#glowCyan)" opacity="0.5"/>
 
     <g class="orbit-group">
-      <circle cx="1035" cy="220" r="178" fill="none" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="3 11"/>
-      <circle cx="1035" cy="42" r="4.5" fill="#5eead4"/>
-      <circle cx="1035" cy="42" r="9" fill="#5eead4" opacity="0.18"/>
+      <circle cx="1035" cy="190" r="176" fill="none" stroke="#22d3ee" stroke-opacity="0.2" stroke-width="1.2" stroke-dasharray="3 11"/>
+      <circle cx="1035" cy="14" r="4.5" fill="#5eead4"/>
+      <circle cx="1035" cy="14" r="9" fill="#5eead4" opacity="0.16"/>
     </g>
-    <circle class="ring-inner" cx="1035" cy="220" r="160" fill="none" stroke="#818cf8" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="26 14"/>
+    <circle class="ring-inner" cx="1035" cy="190" r="158" fill="none" stroke="#818cf8" stroke-opacity="0.2" stroke-width="1.2" stroke-dasharray="26 14"/>
 
-    <!-- pins -->
     <g>
-      <line class="pin" x1="955" y1="116" x2="955" y2="82" style="animation-delay:-0.2s"/>
-      <line class="pin" x1="995" y1="116" x2="995" y2="82" style="animation-delay:-1.1s"/>
-      <line class="pin" x1="1035" y1="116" x2="1035" y2="82" style="animation-delay:-0.6s"/>
-      <line class="pin" x1="1075" y1="116" x2="1075" y2="82" style="animation-delay:-1.8s"/>
-      <line class="pin" x1="1115" y1="116" x2="1115" y2="82" style="animation-delay:-0.9s"/>
-
-      <line class="pin" x1="955" y1="324" x2="955" y2="358" style="animation-delay:-1.5s"/>
-      <line class="pin" x1="995" y1="324" x2="995" y2="358" style="animation-delay:-0.4s"/>
-      <line class="pin" x1="1035" y1="324" x2="1035" y2="358" style="animation-delay:-2.1s"/>
-      <line class="pin" x1="1075" y1="324" x2="1075" y2="358" style="animation-delay:-1.2s"/>
-      <line class="pin" x1="1115" y1="324" x2="1115" y2="358" style="animation-delay:-0.7s"/>
-
-      <line class="pin" x1="931" y1="150" x2="893" y2="150" style="animation-delay:-0.3s"/>
-      <line class="pin" x1="931" y1="185" x2="893" y2="185" style="animation-delay:-1.6s"/>
-      <line class="pin" x1="931" y1="220" x2="893" y2="220" style="animation-delay:-2.4s"/>
-      <line class="pin" x1="931" y1="255" x2="893" y2="255" style="animation-delay:-0.9s"/>
-      <line class="pin" x1="931" y1="290" x2="893" y2="290" style="animation-delay:-1.9s"/>
-
-      <line class="pin" x1="1139" y1="150" x2="1177" y2="150" style="animation-delay:-1.4s"/>
-      <line class="pin" x1="1139" y1="185" x2="1177" y2="185" style="animation-delay:-0.5s"/>
-      <line class="pin" x1="1139" y1="220" x2="1177" y2="220" style="animation-delay:-2.2s"/>
-      <line class="pin" x1="1139" y1="255" x2="1177" y2="255" style="animation-delay:-1s"/>
-      <line class="pin" x1="1139" y1="290" x2="1177" y2="290" style="animation-delay:-1.7s"/>
+      <line class="pin" x1="955" y1="86" x2="955" y2="52" style="animation-delay:-0.2s"/>
+      <line class="pin" x1="995" y1="86" x2="995" y2="52" style="animation-delay:-1.1s"/>
+      <line class="pin" x1="1035" y1="86" x2="1035" y2="52" style="animation-delay:-0.6s"/>
+      <line class="pin" x1="1075" y1="86" x2="1075" y2="52" style="animation-delay:-1.8s"/>
+      <line class="pin" x1="1115" y1="86" x2="1115" y2="52" style="animation-delay:-0.9s"/>
+      <line class="pin" x1="955" y1="294" x2="955" y2="328" style="animation-delay:-1.5s"/>
+      <line class="pin" x1="995" y1="294" x2="995" y2="328" style="animation-delay:-0.4s"/>
+      <line class="pin" x1="1035" y1="294" x2="1035" y2="328" style="animation-delay:-2.1s"/>
+      <line class="pin" x1="1075" y1="294" x2="1075" y2="328" style="animation-delay:-1.2s"/>
+      <line class="pin" x1="1115" y1="294" x2="1115" y2="328" style="animation-delay:-0.7s"/>
+      <line class="pin" x1="931" y1="120" x2="893" y2="120" style="animation-delay:-0.3s"/>
+      <line class="pin" x1="931" y1="155" x2="893" y2="155" style="animation-delay:-1.6s"/>
+      <line class="pin" x1="931" y1="190" x2="893" y2="190" style="animation-delay:-2.4s"/>
+      <line class="pin" x1="931" y1="225" x2="893" y2="225" style="animation-delay:-0.9s"/>
+      <line class="pin" x1="931" y1="260" x2="893" y2="260" style="animation-delay:-1.9s"/>
+      <line class="pin" x1="1139" y1="120" x2="1177" y2="120" style="animation-delay:-1.4s"/>
+      <line class="pin" x1="1139" y1="155" x2="1177" y2="155" style="animation-delay:-0.5s"/>
+      <line class="pin" x1="1139" y1="190" x2="1177" y2="190" style="animation-delay:-2.2s"/>
+      <line class="pin" x1="1139" y1="225" x2="1177" y2="225" style="animation-delay:-1s"/>
+      <line class="pin" x1="1139" y1="260" x2="1177" y2="260" style="animation-delay:-1.7s"/>
     </g>
 
-    <!-- die body -->
-    <rect class="die-glow" x="931" y="116" width="208" height="208" rx="28" fill="#22d3ee" opacity="0.4"/>
-    <rect x="931" y="116" width="208" height="208" rx="28" fill="url(#die)" stroke="url(#chipStroke)" stroke-width="2"/>
-    <rect x="947" y="132" width="176" height="176" rx="17" fill="url(#dieGrid)" stroke="#1e3a4a" stroke-width="1"/>
+    <rect class="die-glow" x="931" y="86" width="208" height="208" rx="28" fill="#22d3ee" opacity="0.38"/>
+    <rect x="931" y="86" width="208" height="208" rx="28" fill="url(#die)" stroke="url(#chipStroke)" stroke-width="2"/>
+    <rect x="947" y="102" width="176" height="176" rx="17" fill="url(#dieGrid)" stroke="#1e3a4a" stroke-width="1"/>
+    <path d="M951 128 V116 H963 M1107 116 H1119 V128 M951 252 V264 H963 M1107 264 H1119 V252" fill="none" stroke="#5eead4" stroke-opacity="0.5" stroke-width="1.6" stroke-linecap="round"/>
 
-    <!-- corner ticks -->
-    <path d="M951 158 V146 H963 M1107 146 H1119 V158 M951 282 V294 H963 M1107 294 H1119 V282" fill="none" stroke="#5eead4" stroke-opacity="0.55" stroke-width="1.6" stroke-linecap="round"/>
-
-    <text x="1035" y="166" text-anchor="middle" class="mono" font-size="11" letter-spacing="2.4" fill="#7dd3fc">SRM IST · ECE</text>
-    <text x="1035" y="252" text-anchor="middle" font-size="92" font-weight="800" fill="url(#nameGrad)">M</text>
-    <text x="1035" y="284" text-anchor="middle" class="mono" font-size="13" letter-spacing="2.4" fill="#5eead4">VLSI × AI</text>
+    <text x="1035" y="136" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="2.2" fill="#7dd3fc">PROFILE</text>
+    <text x="1035" y="222" text-anchor="middle" font-size="92" font-weight="800" fill="url(#nameGrad)">M</text>
+    <text x="1035" y="254" text-anchor="middle" class="mono" font-size="11.5" letter-spacing="1.8" fill="#5eead4">manurupan2007</text>
   </g>
 </svg>
