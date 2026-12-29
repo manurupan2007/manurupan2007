@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-label="Skill matrix: Silicon and hardware — Verilog HDL, RTL design, digital logic, ngspice, KiCad. AI and machine learning — Python, PyTorch, deep learning, audio ML, edge AI. Build and ship — TypeScript, React, Electron, Git, Linux. Exploring now — Quantum computing, VLSI, verification, EDA tooling, edge inference.">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080e1a"/>
+      <stop offset="1" stop-color="#060b14"/>
+    </linearGradient>
+    <linearGradient id="sborder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#334155" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+
+    <clipPath id="cardClip1"><rect x="24" y="66" width="226" height="330" rx="18"/></clipPath>
+    <clipPath id="cardClip2"><rect x="266" y="66" width="226" height="330" rx="18"/></clipPath>
+    <clipPath id="cardClip3"><rect x="508" y="66" width="226" height="330" rx="18"/></clipPath>
+    <clipPath id="cardClip4"><rect x="750" y="66" width="226" height="330" rx="18"/></clipPath>
+
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#1e293b"/>
+    </pattern>
+  </defs>
+
+  <style>
+    text { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", Consolas, "Courier New", monospace; }
+    .title { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+
+    .card { animation: cardIn 0.75s cubic-bezier(0.22, 0.61, 0.36, 1) both; }
+    .k1 { animation-delay: 0.05s; }
+    .k2 { animation-delay: 0.17s; }
+    .k3 { animation-delay: 0.29s; }
+    .k4 { animation-delay: 0.41s; }
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .sheen { animation: sweep 7s ease-in-out infinite; }
+    .sh1 { animation-delay: 0.5s; }
+    .sh2 { animation-delay: 1.4s; }
+    .sh3 { animation-delay: 2.3s; }
+    .sh4 { animation-delay: 3.2s; }
+    @keyframes sweep {
+      0%, 8% { transform: translateX(-120px); opacity: 0; }
+      12% { opacity: 1; }
+      38% { transform: translateX(300px); opacity: 0; }
+      100% { transform: translateX(300px); opacity: 0; }
+    }
+
+    .pill { animation: pillIn 0.45s ease-out both; }
+    @keyframes pillIn {
+      from { opacity: 0; transform: translateX(-8px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .dot { animation: dotPulse 3s ease-in-out infinite; }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+
+    .title-line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: drawLine 1.2s 0.2s ease forwards; }
+    @keyframes drawLine { to { stroke-dashoffset: 0; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .sheen { opacity: 0; }
+      .title-line { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <rect x="2" y="2" width="996" height="416" rx="22" fill="url(#sbg)"/>
+  <rect x="2" y="2" width="996" height="416" rx="22" fill="url(#dots)" opacity="0.6"/>
+  <rect x="2.5" y="2.5" width="995" height="415" rx="21.5" fill="none" stroke="url(#sborder)" stroke-width="1.5"/>
+
+  <text class="title" x="24" y="40" font-size="23" font-weight="800" fill="url(#titleGrad)">SKILL MATRIX</text>
+  <text x="976" y="39" text-anchor="end" font-size="12" letter-spacing="1.6" fill="#64748b">// TOOLS I BUILD WITH</text>
+  <line class="title-line" pathLength="1" x1="24" y1="54" x2="976" y2="54" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Card 1: Silicon & Hardware -->
+  <g class="card k1">
+    <rect x="24" y="66" width="226" height="330" rx="18" fill="#0b1322" stroke="#22d3ee" stroke-opacity="0.28"/>
+    <g clip-path="url(#cardClip1)">
+      <rect class="sheen sh1" x="24" y="66" width="70" height="330" fill="url(#sheenGrad)"/>
+    </g>
+    <circle class="dot" cx="44" cy="94" r="4" fill="#5eead4"/>
+    <text x="58" y="98" font-size="12" font-weight="700" letter-spacing="1.4" fill="#5eead4">SILICON &amp; HARDWARE</text>
+    <line x1="42" y1="114" x2="232" y2="114" stroke="#1e293b"/>
+
+    <g class="pill" style="animation-delay:0.35s">
+      <rect x="42" y="130" width="190" height="36" rx="10" fill="#0e1a2c" stroke="#22d3ee" stroke-opacity="0.16"/>
+      <circle class="dot" cx="58" cy="148" r="3" fill="#5eead4" style="animation-delay:-0.2s"/>
+      <text x="72" y="153" font-size="13" fill="#dbeafe">Verilog HDL</text>
+    </g>
+    <g class="pill" style="animation-delay:0.43s">
+      <rect x="42" y="176" width="190" height="36" rx="10" fill="#0e1a2c" stroke="#22d3ee" stroke-opacity="0.16"/>
+      <circle class="dot" cx="58" cy="194" r="3" fill="#5eead4" style="animation-delay:-0.4s"/>
+      <text x="72" y="199" font-size="13" fill="#dbeafe">RTL Design</text>
+    </g>
+    <g class="pill" style="animation-delay:0.51s">
+      <rect x="42" y="222" width="190" height="36" rx="10" fill="#0e1a2c" stroke="#22d3ee" stroke-opacity="0.16"/>
+      <circle class="dot" cx="58" cy="240" r="3" fill="#5eead4" style="animation-delay:-0.6s"/>
+      <text x="72" y="245" font-size="13" fill="#dbeafe">Digital Logic</text>
+    </g>
+    <g class="pill" style="animation-delay:0.59s">
+      <rect x="42" y="268" width="190" height="36" rx="10" fill="#0e1a2c" stroke="#22d3ee" stroke-opacity="0.16"/>
+      <circle class="dot" cx="58" cy="286" r="3" fill="#5eead4" style="animation-delay:-0.8s"/>
+      <text x="72" y="291" font-size="13" fill="#dbeafe">ngspice</text>
+    </g>
+    <g class="pill" style="animation-delay:0.67s">
+      <rect x="42" y="314" width="190" height="36" rx="10" fill="#0e1a2c" stroke="#22d3ee" stroke-opacity="0.16"/>
+      <circle class="dot" cx="58" cy="332" r="3" fill="#5eead4" style="animation-delay:-1s"/>
+      <text x="72" y="337" font-size="13" fill="#dbeafe">KiCad</text>
+    </g>
+  </g>
+
+  <!-- Card 2: AI & ML -->
+  <g class="card k2">
+    <rect x="266" y="66" width="226" height="330" rx="18" fill="#0b1322" stroke="#818cf8" stroke-opacity="0.32"/>
+    <g clip-path="url(#cardClip2)">
+      <rect class="sheen sh2" x="266" y="66" width="70" height="330" fill="url(#sheenGrad)"/>
+    </g>
+    <circle class="dot" cx="286" cy="94" r="4" fill="#a5b4fc" style="animation-delay:-0.5s"/>
+    <text x="300" y="98" font-size="12" font-weight="700" letter-spacing="1.4" fill="#a5b4fc">AI &amp; MACHINE LEARNING</text>
+    <line x1="284" y1="114" x2="474" y2="114" stroke="#1e293b"/>
+
+    <g class="pill" style="animation-delay:0.47s">
+      <rect x="284" y="130" width="190" height="36" rx="10" fill="#121729" stroke="#818cf8" stroke-opacity="0.2"/>
+      <circle class="dot" cx="300" cy="148" r="3" fill="#a5b4fc" style="animation-delay:-0.3s"/>
+      <text x="314" y="153" font-size="13" fill="#e0e7ff">Python</text>
+    </g>
+    <g class="pill" style="animation-delay:0.55s">
+      <rect x="284" y="176" width="190" height="36" rx="10" fill="#121729" stroke="#818cf8" stroke-opacity="0.2"/>
+      <circle class="dot" cx="300" cy="194" r="3" fill="#a5b4fc" style="animation-delay:-0.5s"/>
+      <text x="314" y="199" font-size="13" fill="#e0e7ff">PyTorch</text>
+    </g>
+    <g class="pill" style="animation-delay:0.63s">
+      <rect x="284" y="222" width="190" height="36" rx="10" fill="#121729" stroke="#818cf8" stroke-opacity="0.2"/>
+      <circle class="dot" cx="300" cy="240" r="3" fill="#a5b4fc" style="animation-delay:-0.7s"/>
+      <text x="314" y="245" font-size="13" fill="#e0e7ff">Deep Learning</text>
+    </g>
+    <g class="pill" style="animation-delay:0.71s">
+      <rect x="284" y="268" width="190" height="36" rx="10" fill="#121729" stroke="#818cf8" stroke-opacity="0.2"/>
+      <circle class="dot" cx="300" cy="286" r="3" fill="#a5b4fc" style="animation-delay:-0.9s"/>
+      <text x="314" y="291" font-size="13" fill="#e0e7ff">Audio ML</text>
+    </g>
+    <g class="pill" style="animation-delay:0.79s">
+      <rect x="284" y="314" width="190" height="36" rx="10" fill="#121729" stroke="#818cf8" stroke-opacity="0.2"/>
+      <circle class="dot" cx="300" cy="332" r="3" fill="#a5b4fc" style="animation-delay:-1.1s"/>
+      <text x="314" y="337" font-size="13" fill="#e0e7ff">Edge AI</text>
+    </g>
+  </g>
+
+  <!-- Card 3: Build & Ship -->
+  <g class="card k3">
+    <rect x="508" y="66" width="226" height="330" rx="18" fill="#0b1322" stroke="#fbbf24" stroke-opacity="0.28"/>
+    <g clip-path="url(#cardClip3)">
+      <rect class="sheen sh3" x="508" y="66" width="70" height="330" fill="url(#sheenGrad)"/>
+    </g>
+    <circle class="dot" cx="528" cy="94" r="4" fill="#fbbf24" style="animation-delay:-1s"/>
+    <text x="542" y="98" font-size="12" font-weight="700" letter-spacing="1.4" fill="#fbbf24">BUILD &amp; SHIP</text>
+    <line x1="526" y1="114" x2="716" y2="114" stroke="#1e293b"/>
+
+    <g class="pill" style="animation-delay:0.59s">
+      <rect x="526" y="130" width="190" height="36" rx="10" fill="#161a22" stroke="#fbbf24" stroke-opacity="0.18"/>
+      <circle class="dot" cx="542" cy="148" r="3" fill="#fbbf24" style="animation-delay:-0.4s"/>
+      <text x="556" y="153" font-size="13" fill="#fef3c7">TypeScript</text>
+    </g>
+    <g class="pill" style="animation-delay:0.67s">
+      <rect x="526" y="176" width="190" height="36" rx="10" fill="#161a22" stroke="#fbbf24" stroke-opacity="0.18"/>
+      <circle class="dot" cx="542" cy="194" r="3" fill="#fbbf24" style="animation-delay:-0.6s"/>
+      <text x="556" y="199" font-size="13" fill="#fef3c7">React</text>
+    </g>
+    <g class="pill" style="animation-delay:0.75s">
+      <rect x="526" y="222" width="190" height="36" rx="10" fill="#161a22" stroke="#fbbf24" stroke-opacity="0.18"/>
+      <circle class="dot" cx="542" cy="240" r="3" fill="#fbbf24" style="animation-delay:-0.8s"/>
+      <text x="556" y="245" font-size="13" fill="#fef3c7">Electron</text>
+    </g>
+    <g class="pill" style="animation-delay:0.83s">
+      <rect x="526" y="268" width="190" height="36" rx="10" fill="#161a22" stroke="#fbbf24" stroke-opacity="0.18"/>
+      <circle class="dot" cx="542" cy="286" r="3" fill="#fbbf24" style="animation-delay:-1s"/>
+      <text x="556" y="291" font-size="13" fill="#fef3c7">Git</text>
+    </g>
+    <g class="pill" style="animation-delay:0.91s">
+      <rect x="526" y="314" width="190" height="36" rx="10" fill="#161a22" stroke="#fbbf24" stroke-opacity="0.18"/>
+      <circle class="dot" cx="542" cy="332" r="3" fill="#fbbf24" style="animation-delay:-1.2s"/>
+      <text x="556" y="337" font-size="13" fill="#fef3c7">Linux</text>
+    </g>
+  </g>
+
+  <!-- Card 4: Exploring -->
+  <g class="card k4">
+    <rect x="750" y="66" width="226" height="330" rx="18" fill="#0b1322" stroke="#34d399" stroke-opacity="0.28"/>
+    <g clip-path="url(#cardClip4)">
+      <rect class="sheen sh4" x="750" y="66" width="70" height="330" fill="url(#sheenGrad)"/>
+    </g>
+    <circle class="dot" cx="770" cy="94" r="4" fill="#34d399" style="animation-delay:-1.5s"/>
+    <text x="784" y="98" font-size="12" font-weight="700" letter-spacing="1.4" fill="#34d399">EXPLORING NOW</text>
+    <line x1="768" y1="114" x2="958" y2="114" stroke="#1e293b"/>
+
+    <g class="pill" style="animation-delay:0.71s">
+      <rect x="768" y="130" width="190" height="36" rx="10" fill="#0e1d1c" stroke="#34d399" stroke-opacity="0.18"/>
+      <circle class="dot" cx="784" cy="148" r="3" fill="#34d399" style="animation-delay:-0.5s"/>
+      <text x="798" y="153" font-size="13" fill="#d1fae5">Quantum Computing</text>
+    </g>
+    <g class="pill" style="animation-delay:0.79s">
+      <rect x="768" y="176" width="190" height="36" rx="10" fill="#0e1d1c" stroke="#34d399" stroke-opacity="0.18"/>
+      <circle class="dot" cx="784" cy="194" r="3" fill="#34d399" style="animation-delay:-0.7s"/>
+      <text x="798" y="199" font-size="13" fill="#d1fae5">VLSI</text>
+    </g>
+    <g class="pill" style="animation-delay:0.87s">
+      <rect x="768" y="222" width="190" height="36" rx="10" fill="#0e1d1c" stroke="#34d399" stroke-opacity="0.18"/>
+      <circle class="dot" cx="784" cy="240" r="3" fill="#34d399" style="animation-delay:-0.9s"/>
+      <text x="798" y="245" font-size="13" fill="#d1fae5">Verification</text>
+    </g>
+    <g class="pill" style="animation-delay:0.95s">
+      <rect x="768" y="268" width="190" height="36" rx="10" fill="#0e1d1c" stroke="#34d399" stroke-opacity="0.18"/>
+      <circle class="dot" cx="784" cy="286" r="3" fill="#34d399" style="animation-delay:-1.1s"/>
+      <text x="798" y="291" font-size="13" fill="#d1fae5">Open-Source EDA</text>
+    </g>
+    <g class="pill" style="animation-delay:1.03s">
+      <rect x="768" y="314" width="190" height="36" rx="10" fill="#0e1d1c" stroke="#34d399" stroke-opacity="0.18"/>
+      <circle class="dot" cx="784" cy="332" r="3" fill="#34d399" style="animation-delay:-1.3s"/>
+      <text x="798" y="337" font-size="13" fill="#d1fae5">Edge Inference</text>
+    </g>
+  </g>
+</svg>
