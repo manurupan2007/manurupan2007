@@ -1,16 +1,12 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Manurupan M — C, C++, Python, KiCad, ngspice and OpenCode." />
+  <img src="assets/hero.svg" width="100%" alt="Manurupan M — C, C++, Python, KiCad, ngspice and OpenCode." />
 </div>
 
 ### Hi, I'm Manurupan
 
 I build software and hardware projects in public.
 
-**Skills & tools**
-
-<div align="center">
-  <img src="assets/skills.svg" width="100%" alt="Skills and tools: C, C++, Python, KiCad, ngspice and OpenCode." />
-</div>
+**Skills & tools:** C · C++ · Python · KiCad · ngspice · OpenCode
 
 **Projects**
 
